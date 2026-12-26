@@ -1,6 +1,5 @@
 # Java-Library-Management-System
-Simple library management system made using java, jdbc and sqllite
-
+Simple library management system made using Java Swing, JDBC and SQLite
 Library Management System
 A desktop mini project in Java Swing + JDBC + SQLite. A librarian logs in, manages books and students,
 issues and returns books, and gets fines and reports automatically.
